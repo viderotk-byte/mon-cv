@@ -16,7 +16,7 @@
 body {
     margin: 0;
     min-height: 100vh;
-    padding: 48px 20px;
+    padding: 0;
     background: var(--fond);
     color: var(--texte);
     font-family: "Segoe UI", Arial, sans-serif;
@@ -25,11 +25,8 @@ body {
 
 body > section {
     max-width: 900px;
-    margin: 0 auto 16px;
+    margin: 0 auto;
     background: var(--blanc);
-    border: 1px solid #ebe8f1;
-    border-radius: 14px;
-    box-shadow: 0 18px 45px rgba(80, 73, 100, 0.10);
 }
 
 section {
@@ -37,7 +34,6 @@ section {
 }
 
 #titre {
-    margin-top: 0;
     padding-top: 56px;
     padding-bottom: 56px;
     background: linear-gradient(135deg, var(--rose-pastel), var(--lavande));
@@ -76,11 +72,8 @@ p {
 }
 
 article {
-    margin: 12px 0;
-    padding: 18px 20px;
-    background: #faf9fc;
-    border-left: 4px solid var(--menthe);
-    border-radius: 8px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeaf3;
 }
 
 .date {
@@ -102,15 +95,10 @@ ul {
 li {
     padding: 12px 14px;
     background: #faf9fc;
-    border-radius: 8px;
     color: var(--texte-clair);
 }
 
 @media (max-width: 600px) {
-    body {
-        padding: 20px 12px;
-    }
-
     section {
         padding: 28px 24px;
     }
